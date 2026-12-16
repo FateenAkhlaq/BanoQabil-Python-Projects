@@ -1,6 +1,6 @@
 # Hangman Game (Python GUI)
 
-**Made by:** _your name here_
+**Made by:** Fateen Akhlaq
 
 A simple Hangman game with a window. You pick a theme and guess a hidden word one letter at a time. You are allowed 6 wrong guesses. The game saves your total wins and best score.
 
